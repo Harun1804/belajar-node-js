@@ -19,7 +19,7 @@
   "homepage": "https://github.com/Harun1804/belajar-node-js#readme",
   "dependencies": {
     "chalk": "^4.1.0",
-    "validator": "^13.5.2",
+    "validator": "^13.15.22",
     "yargs": "^16.2.0"
   }
 }
